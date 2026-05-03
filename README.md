@@ -13,12 +13,12 @@ KiwixAI turns your offline Kiwix library into a searchable, AI-powered knowledge
 
 - 🔍 **Smart Search** — searches your entire Kiwix 
 ZIM library and answers with AI
-- 🧠 **Semantic Search** — finds articles by meaning, not just keywords<img width="1710" height="1061" alt="JIC-SEARCH-02" src="https://github.com/user-attachments/assets/9fb2c899-4255-4ad6-ba71-05fdf0030063" />
+- 🧠 **Semantic Search** — finds articles by meaning, not just keywords
 <img width="1712" height="1067" alt="JIC-SEARCH" src="https://github.com/user-attachments/assets/ec52bbdb-6adb-4406-a6f0-9e06bd666d6b" />
+<img width="1710" height="1061" alt="JIC-SEARCH-02" src="https://github.com/user-attachments/assets/9fb2c899-4255-4ad6-ba71-05fdf0030063" />
 - 🔀 **Combined Mode** — Kiwix results + free Ollama answer simultaneously
 - 💬 **Free Answer** — ask Ollama anything from its own training knowledge
 - 📚 **My Library** — browse and m
-
 <img width="1717" height="1068" alt="JIC-LIBRARIES" src="https://github.com/user-attachments/assets/fd85ef75-c76d-48fc-888a-4985d7873556" />
 anage all your ZIM files by category
 - 📄 **My Documents** — upload and AI-search your o![Uploading Screenshot 2026-05-03 at 6.34.05 PM.png…]()
