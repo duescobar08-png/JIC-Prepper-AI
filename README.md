@@ -8,18 +8,27 @@ KiwixAI turns your offline Kiwix library into a searchable, AI-powered knowledge
 
 ---
 
-## ✨ Features
+## ✨ Features<img width="1710" height="1066" alt="JIC-VIDS" src="https://github.com/user-attachments/assets/536154a8-053b-4d90-bd07-51dc1916ce36" />
 
-- 🔍 **Smart Search** — searches your entire Kiwix ZIM library and answers with AI
-- 🧠 **Semantic Search** — finds articles by meaning, not just keywords
+
+- 🔍 **Smart Search** — searches your entire Kiwix 
+ZIM library and answers with AI
+- 🧠 **Semantic Search** — finds articles by meaning, not just keywords<img width="1710" height="1061" alt="JIC-SEARCH-02" src="https://github.com/user-attachments/assets/9fb2c899-4255-4ad6-ba71-05fdf0030063" />
+<img width="1712" height="1067" alt="JIC-SEARCH" src="https://github.com/user-attachments/assets/ec52bbdb-6adb-4406-a6f0-9e06bd666d6b" />
 - 🔀 **Combined Mode** — Kiwix results + free Ollama answer simultaneously
 - 💬 **Free Answer** — ask Ollama anything from its own training knowledge
-- 📚 **My Library** — browse and manage all your ZIM files by category
-- 📄 **My Documents** — upload and AI-search your own PDFs, Word docs, text files
+- 📚 **My Library** — browse and m
+
+<img width="1717" height="1068" alt="JIC-LIBRARIES" src="https://github.com/user-attachments/assets/fd85ef75-c76d-48fc-888a-4985d7873556" />
+anage all your ZIM files by category
+- 📄 **My Documents** — upload and AI-search your o![Uploading Screenshot 2026-05-03 at 6.34.05 PM.png…]()
+wn PDFs, Word docs, text files<img width="1712" height="1068" alt="JIC-DOCS" src="https://github.com/user-attachments/assets/959c9d87-f994-4edc-9dca-1336536fd144" />
 - 🎬 **Prepper Videos** — organize and play local videos with image galleries
 - 🖼️ **Image Upload** — add images to any video folder with lightbox viewer
 - ⟳ **One-click restart** — rebuilds Kiwix library and restarts services automatically
-
+<img width="1710" height="1066" alt="JIC-VIDS" src="https://github.com/user-attachments/assets/00468fb6-2eb3-4e7c-9c94-6e1a6c5105aa" />
+<img width="1716" height="1035" alt="JIC-VIDS-02" src="https://github.com/user-attachments/assets/8d4a9967-ae83-42fe-84ba-11ebefe5a20a" />
+<img width="1711" height="1067" alt="JIC-VIDS-03" src="https://github.com/user-attachments/assets/13391851-8d02-48dd-8699-9eb2a3e84565" />
 ---
 
 ## 🖥️ Requirements
